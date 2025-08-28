@@ -1,4 +1,4 @@
-# CMMT_based_axi-PLIC-CLSVOF_method
+# NS_solver_stream_function_vorticity_MHD
 This repository contain the codes (written in C++) for stream function vorticity formulation with pseudo-transient relaxation for computation of incompressible single phase flow and conjugate heat transfer in two-dimensional Cartesian coordinates. The energy equation is coupled with the momentum equation (mixed convection phenomenon). Finite Difference Method is used to discretize the governing equations.
 
 The code is designed to solve the magneto-hydrodynamic mixed convection in a lid driven cavity sustained by conjugate heat transfer.
